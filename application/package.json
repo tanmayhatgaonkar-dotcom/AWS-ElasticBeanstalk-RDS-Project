@@ -1,0 +1,12 @@
+{
+  "name": "beanstalk-rds-nodejs-app",
+  "version": "1.0.0",
+  "description": "AWS Elastic Beanstalk Node.js app connected to an Amazon RDS SQL Server database",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "mssql": "^11.0.1"
+  }
+}
